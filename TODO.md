@@ -1,0 +1,2 @@
+- [x] Update `app/(root)/_layout.tsx` to be a true signed-in root layout (remove signed-in redirect, redirect signed-out users to `/sign-in`).
+- [ ] Reload the app and verify OTP finalize no longer throws the navigator screen error.
