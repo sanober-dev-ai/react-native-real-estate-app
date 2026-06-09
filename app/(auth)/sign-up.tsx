@@ -50,7 +50,6 @@ export default function SignUp() {
             return;
           }
           const url = decorateUrl("/sign-in");
-          console.log("Navigating to:", url);
           router.replace(url as any);
         },
       });

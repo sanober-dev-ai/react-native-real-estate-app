@@ -50,7 +50,7 @@ export default function SignIn() {
     if (signIn.status === "complete") {
       await signIn.finalize({
         navigate: ({ session, decorateUrl }) => {
-          if (session?.currentTask) {
+          if (session.currentTask) {
             console.log(session?.currentTask);
             return;
           }
